@@ -1,0 +1,18 @@
+data = [7,1,5,3,6,4]
+profit = 0
+i = 0 
+j = i+1
+
+while j <len(data):
+    if data[j] - data[i] > profit :
+        profit = data[j] - data[i]
+        
+    print("index i",i,"index j",j,"diffrence" , data[j] - data[i])
+
+    if j == len(data)-1:
+        i = i+1
+        j = i+1
+    else:
+        j+=1
+    
+print(profit)
