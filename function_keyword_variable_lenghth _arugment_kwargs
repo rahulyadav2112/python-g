@@ -1,0 +1,9 @@
+def studentdetails(**xyz):
+    print(xyz,type(xyz))
+
+studentdetails(id = 100,name = "rahul",fee = 1000)
+studentdetails(id = 99,name = "mohit",fee = 6000)
+
+def car(**details):
+    print(details["brand"])
+car(brand = "tata",price = 1000000,model = "nexon",color = "blak")
