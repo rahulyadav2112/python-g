@@ -6,4 +6,51 @@ studentdetails(id = 99,name = "mohit",fee = 6000)
 
 def car(**details):
     print(details["brand"])
+
+
 car(brand = "tata",price = 1000000,model = "nexon",color = "blak")
+
+def mobile(**info):
+    print(info)
+mobile(brand = "sumsumg",ram = 8,price = 20000)
+
+def main(**info):
+   for i in info:
+    print(i)
+main(brand = "sumsumg",price = 10000)
+
+def main1(**info):
+   for i in info:
+      print(i,":",info[i])
+main1(brand = "sumsumg",ram = 8,price = 20000)
+
+def book(**info):
+   for i in info:
+    print(i)
+book(name = "pyhton",price = 3000)
+
+def laptop(**info):
+   for i in info:
+      print(info[i])
+laptop(brand="hp",ran = 8)
+
+def college(**info):
+   for i in info:
+      print(i,":",info[i])
+college(name = "rahul",city = "jaipur",course = "bca")
+
+def count(**info):
+    count = 0
+    for i in info:
+        count+=1
+    print(count)
+count(a = 1 ,b = 2, c = 3)
+
+def marks (**subject):
+   sum = 0
+   for i in subject:
+    print(i,":",subject[i])
+    sum = sum+subject[i]
+    print(sum)
+marks(pyhthon = 80,java = 70,c = 90)
+
